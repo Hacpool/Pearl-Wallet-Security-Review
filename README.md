@@ -1,5 +1,13 @@
 # Pearl Wallet Security Review
 
+<p align="center">
+  <img src="assets/pearlresearch.jpg" alt="Pearl Wallet logo" width="128">
+</p>
+
+<p align="center">
+  <a href="https://chromewebstore.google.com/detail/pearl-wallet/hoagjpnikohppplfmgifdlgiblpohojk?authuser=0&hl=tr">Install Pearl Wallet on Chrome Web Store</a>
+</p>
+
 This repository is a public security-review disclosure package for Pearl Wallet.
 
 It is intentionally not a full, buildable wallet source repository. The goal is to let users and independent reviewers inspect the wallet security model, Chrome permissions, cryptographic storage approach, transaction fee policy, and release package fingerprints without publishing private infrastructure, backend deployment material, signing secrets, or a directly reusable full wallet implementation.
@@ -7,7 +15,7 @@ It is intentionally not a full, buildable wallet source repository. The goal is 
 ## Production Wallet
 
 - Chrome Web Store extension ID: `hoagjpnikohppplfmgifdlgiblpohojk`
-- Chrome Web Store URL: `https://chromewebstore.google.com/detail/hoagjpnikohppplfmgifdlgiblpohojk`
+- Chrome Web Store URL: `https://chromewebstore.google.com/detail/pearl-wallet/hoagjpnikohppplfmgifdlgiblpohojk?authuser=0&hl=tr`
 - Current reviewed version: `0.1.5`
 - Privacy Policy: `https://api.hacdstore.info/privacy-policy`
 - Pearl explorer host permission: `https://blockbook.pearlresearch.ai/*`
